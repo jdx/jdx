@@ -64,7 +64,7 @@
 			"logo": "https://jdx.dev/images/projects/mr-boxington.svg",
 			"name": "mr boxington",
 			"repo": "jdx/mr-boxington",
-			"stars": "828",
+			"stars": "836",
 			"tagline": "a shared Rust build cache"
 		},
 		{
@@ -75,7 +75,7 @@
 			"logo": "https://jdx.dev/images/projects/pitchfork.png",
 			"name": "pitchfork",
 			"repo": "jdx/pitchfork",
-			"stars": "724",
+			"stars": "726",
 			"tagline": "daemons with DX"
 		},
 		{
@@ -86,7 +86,7 @@
 			"logo": "https://jdx.dev/images/projects/jactionlint.svg",
 			"name": "jactionlint",
 			"repo": "jdx/jactionlint",
-			"stars": "363",
+			"stars": "365",
 			"tagline": "GitHub Actions workflow linter"
 		},
 		{
@@ -108,7 +108,7 @@
 			"logo": "https://jdx.dev/images/projects/packslip.svg",
 			"name": "packslip",
 			"repo": "jdx/packslip",
-			"stars": "227",
+			"stars": "228",
 			"tagline": "signed release manifests"
 		},
 		{
@@ -183,33 +183,33 @@
 		}
 	],
 	"mau": {
-		"date": "2026-11-27",
-		"value": 9269845,
-		"dau": 385627
+		"date": "2026-11-28",
+		"value": 9173514,
+		"dau": 230879
 	},
-	"stars": 47382,
+	"stars": 47413,
 	"issues": {
-		"count": 2,
+		"count": 5,
 		"query": "user:jdx org:aubepkg is:public archived:false is:open is:issue"
 	},
 	"prs": {
-		"count": 19,
+		"count": 23,
 		"query": "user:jdx org:aubepkg is:public archived:false is:open is:pr draft:false -author:app/github-actions -author:mise-en-dev -author:app/renovate NOT \"chore: release\" in:title"
 	},
 	"github": {
 		"created_at": "2010-03-04T23:56:27Z",
-		"followers": 4509,
+		"followers": 4510,
 		"public_repos": 417,
-		"prs": 14464,
-		"prs_merged": 13652,
+		"prs": 14477,
+		"prs_merged": 13661,
 		"year": 2026,
-		"contributions_year": 24174,
-		"contributions_all": 67186,
+		"contributions_year": 24189,
+		"contributions_all": 67201,
 		"streak_current": 133,
 		"streak_longest": 133,
 		"languages": {
-			"Rust": 72690201,
-			"Shell": 8935680,
+			"Rust": 72801859,
+			"Shell": 8941943,
 			"Go": 7768754,
 			"TypeScript": 2602547,
 			"Python": 2239220,
