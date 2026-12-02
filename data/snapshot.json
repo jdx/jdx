@@ -183,41 +183,41 @@
 		}
 	],
 	"mau": {
-		"date": "2026-11-29",
-		"value": 9110058,
-		"dau": 252472
+		"date": "2026-11-30",
+		"value": 9504994,
+		"dau": 759383
 	},
-	"stars": 47560,
+	"stars": 47625,
 	"issues": {
-		"count": 12,
-		"query": "user:jdx org:aubepkg is:public archived:false is:open is:issue -author:app/github-actions"
+		"count": 1,
+		"query": "user:jdx org:aubepkg is:public archived:false is:open is:issue"
 	},
 	"prs": {
-		"count": 14,
+		"count": 4,
 		"query": "user:jdx org:aubepkg is:public archived:false is:open is:pr draft:false -author:app/github-actions -author:mise-en-dev -author:app/renovate NOT \"chore: release\" in:title"
 	},
 	"github": {
 		"created_at": "2010-03-04T23:56:27Z",
-		"followers": 4516,
+		"followers": 4518,
 		"public_repos": 417,
-		"prs": 14604,
-		"prs_merged": 13798,
+		"prs": 14697,
+		"prs_merged": 13897,
 		"year": 2026,
-		"contributions_year": 24395,
-		"contributions_all": 67407,
-		"streak_current": 135,
-		"streak_longest": 135,
+		"contributions_year": 24503,
+		"contributions_all": 67515,
+		"streak_current": 136,
+		"streak_longest": 136,
 		"languages": {
-			"Rust": 74464498,
-			"Shell": 9179401,
+			"Rust": 74873019,
+			"Shell": 9255009,
 			"Go": 7773949,
-			"TypeScript": 2604118,
-			"Python": 2240522,
-			"JavaScript": 1537647,
+			"TypeScript": 2611589,
+			"Python": 2243126,
+			"JavaScript": 1538968,
 			"Vim Script": 1006159,
-			"PowerShell": 599201,
-			"Pkl": 583580,
-			"Lua": 322927,
+			"PowerShell": 600662,
+			"Pkl": 584094,
+			"Lua": 308676,
 			"HTML": 308587,
 			"C": 282267,
 			"CSS": 263679,
