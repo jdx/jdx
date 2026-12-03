@@ -64,7 +64,7 @@
 			"logo": "https://jdx.dev/images/projects/mr-boxington.svg",
 			"name": "mr boxington",
 			"repo": "jdx/mr-boxington",
-			"stars": "860",
+			"stars": "884",
 			"tagline": "a shared Rust build cache"
 		},
 		{
@@ -86,7 +86,7 @@
 			"logo": "https://jdx.dev/images/projects/jactionlint.svg",
 			"name": "jactionlint",
 			"repo": "jdx/jactionlint",
-			"stars": "370",
+			"stars": "372",
 			"tagline": "GitHub Actions workflow linter"
 		},
 		{
@@ -108,7 +108,7 @@
 			"logo": "https://jdx.dev/images/projects/packslip.svg",
 			"name": "packslip",
 			"repo": "jdx/packslip",
-			"stars": "229",
+			"stars": "231",
 			"tagline": "signed release manifests"
 		},
 		{
@@ -119,7 +119,7 @@
 			"logo": "https://jdx.dev/images/projects/communique.svg",
 			"name": "communique",
 			"repo": "jdx/communique",
-			"stars": "131",
+			"stars": "133",
 			"tagline": "AI-edited release notes"
 		},
 		{
@@ -183,45 +183,45 @@
 		}
 	],
 	"mau": {
-		"date": "2026-11-30",
-		"value": 9504994,
-		"dau": 759383
+		"date": "2026-12-02",
+		"value": 10576212,
+		"dau": 1071206
 	},
-	"stars": 47625,
+	"stars": 47679,
 	"issues": {
 		"count": 1,
 		"query": "user:jdx org:aubepkg is:public archived:false is:open is:issue"
 	},
 	"prs": {
-		"count": 4,
+		"count": 9,
 		"query": "user:jdx org:aubepkg is:public archived:false is:open is:pr draft:false -author:app/github-actions -author:mise-en-dev -author:app/renovate NOT \"chore: release\" in:title"
 	},
 	"github": {
 		"created_at": "2010-03-04T23:56:27Z",
-		"followers": 4518,
+		"followers": 4522,
 		"public_repos": 417,
-		"prs": 14697,
-		"prs_merged": 13897,
+		"prs": 14792,
+		"prs_merged": 13987,
 		"year": 2026,
-		"contributions_year": 24503,
-		"contributions_all": 67515,
-		"streak_current": 136,
-		"streak_longest": 136,
+		"contributions_year": 24594,
+		"contributions_all": 67606,
+		"streak_current": 137,
+		"streak_longest": 137,
 		"languages": {
-			"Rust": 74873019,
-			"Shell": 9255009,
+			"Rust": 75360901,
+			"Shell": 9374767,
 			"Go": 7773949,
-			"TypeScript": 2611589,
-			"Python": 2243126,
-			"JavaScript": 1538968,
+			"TypeScript": 2613906,
+			"Python": 2243140,
+			"JavaScript": 1544987,
 			"Vim Script": 1006159,
 			"PowerShell": 600662,
-			"Pkl": 584094,
+			"Pkl": 594901,
 			"Lua": 308676,
 			"HTML": 308587,
 			"C": 282267,
 			"CSS": 263679,
-			"Astro": 200405,
+			"Astro": 203392,
 			"Ruby": 182267,
 			"Luau": 174249,
 			"Vue": 143936,
