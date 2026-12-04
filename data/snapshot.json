@@ -9,7 +9,7 @@
 			"logo": "https://jdx.dev/images/projects/mise.svg",
 			"name": "mise",
 			"repo": "jdx/mise",
-			"stars": "36.7k",
+			"stars": "36.8k",
 			"tagline": "dev tools, env vars, and tasks"
 		},
 		{
@@ -64,7 +64,7 @@
 			"logo": "https://jdx.dev/images/projects/mr-boxington.svg",
 			"name": "mr boxington",
 			"repo": "jdx/mr-boxington",
-			"stars": "884",
+			"stars": "888",
 			"tagline": "a shared Rust build cache"
 		},
 		{
@@ -75,7 +75,7 @@
 			"logo": "https://jdx.dev/images/projects/pitchfork.png",
 			"name": "pitchfork",
 			"repo": "jdx/pitchfork",
-			"stars": "728",
+			"stars": "730",
 			"tagline": "daemons with DX"
 		},
 		{
@@ -130,7 +130,7 @@
 			"logo": "https://jdx.dev/images/projects/tak.svg",
 			"name": "tak",
 			"repo": "jdx/tak",
-			"stars": "50",
+			"stars": "51",
 			"tagline": "CLI performance, tracked"
 		},
 		{
@@ -183,40 +183,40 @@
 		}
 	],
 	"mau": {
-		"date": "2026-12-02",
-		"value": 10576212,
-		"dau": 1071206
+		"date": "2026-12-03",
+		"value": 11002644,
+		"dau": 954102
 	},
-	"stars": 47679,
+	"stars": 47716,
 	"issues": {
-		"count": 1,
+		"count": 2,
 		"query": "user:jdx org:aubepkg is:public archived:false is:open is:issue"
 	},
 	"prs": {
-		"count": 9,
+		"count": 16,
 		"query": "user:jdx org:aubepkg is:public archived:false is:open is:pr draft:false -author:app/github-actions -author:mise-en-dev -author:app/renovate NOT \"chore: release\" in:title"
 	},
 	"github": {
 		"created_at": "2010-03-04T23:56:27Z",
-		"followers": 4522,
-		"public_repos": 417,
-		"prs": 14792,
-		"prs_merged": 13987,
+		"followers": 4527,
+		"public_repos": 418,
+		"prs": 14870,
+		"prs_merged": 14056,
 		"year": 2026,
-		"contributions_year": 24594,
-		"contributions_all": 67606,
-		"streak_current": 137,
-		"streak_longest": 137,
+		"contributions_year": 24669,
+		"contributions_all": 67681,
+		"streak_current": 138,
+		"streak_longest": 138,
 		"languages": {
-			"Rust": 75360901,
-			"Shell": 9374767,
+			"Rust": 75787863,
+			"Shell": 9434091,
 			"Go": 7773949,
-			"TypeScript": 2613906,
+			"TypeScript": 2614307,
 			"Python": 2243140,
-			"JavaScript": 1544987,
+			"JavaScript": 1545206,
 			"Vim Script": 1006159,
 			"PowerShell": 600662,
-			"Pkl": 594901,
+			"Pkl": 597424,
 			"Lua": 308676,
 			"HTML": 308587,
 			"C": 282267,
@@ -225,12 +225,12 @@
 			"Ruby": 182267,
 			"Luau": 174249,
 			"Vue": 143936,
-			"Objective-C++": 120613,
+			"Objective-C++": 121345,
 			"Roff": 68767,
 			"Dockerfile": 40523,
 			"Assembly": 39003,
 			"Nix": 30694,
-			"C++": 28579,
+			"C++": 28605,
 			"Linker Script": 24748,
 			"Less": 10634,
 			"HCL": 9698,
