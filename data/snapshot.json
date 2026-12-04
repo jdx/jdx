@@ -193,7 +193,7 @@
 		"query": "user:jdx org:aubepkg is:public archived:false is:open is:issue"
 	},
 	"prs": {
-		"count": 22,
+		"count": 21,
 		"query": "user:jdx org:aubepkg is:public archived:false is:open is:pr draft:false -author:app/github-actions -author:mise-en-dev -author:app/renovate NOT \"chore: release\" in:title"
 	},
 	"github": {
@@ -203,8 +203,8 @@
 		"prs": 14921,
 		"prs_merged": 14097,
 		"year": 2026,
-		"contributions_year": 24654,
-		"contributions_all": 67666,
+		"contributions_year": 24668,
+		"contributions_all": 67680,
 		"streak_current": 138,
 		"streak_longest": 138,
 		"languages": {
