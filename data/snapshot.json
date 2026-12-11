@@ -187,7 +187,7 @@
 		"value": 13211380,
 		"dau": 986005
 	},
-	"stars": 48059,
+	"stars": 48060,
 	"issues": {
 		"count": 30,
 		"query": "user:jdx org:aubepkg is:public archived:false is:open is:issue -author:app/github-actions"
