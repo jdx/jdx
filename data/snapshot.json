@@ -9,7 +9,7 @@
 			"logo": "https://jdx.dev/images/projects/mise.svg",
 			"name": "mise",
 			"repo": "jdx/mise",
-			"stars": "36.9k",
+			"stars": "37k",
 			"tagline": "dev tools, env vars, and tasks"
 		},
 		{
@@ -64,7 +64,7 @@
 			"logo": "https://jdx.dev/images/projects/mr-boxington.svg",
 			"name": "mr boxington",
 			"repo": "jdx/mr-boxington",
-			"stars": "921",
+			"stars": "924",
 			"tagline": "a shared Rust build cache"
 		},
 		{
@@ -75,7 +75,7 @@
 			"logo": "https://jdx.dev/images/projects/pitchfork.png",
 			"name": "pitchfork",
 			"repo": "jdx/pitchfork",
-			"stars": "737",
+			"stars": "740",
 			"tagline": "daemons with DX"
 		},
 		{
@@ -86,7 +86,7 @@
 			"logo": "https://jdx.dev/images/projects/jactionlint.svg",
 			"name": "jactionlint",
 			"repo": "jdx/jactionlint",
-			"stars": "380",
+			"stars": "381",
 			"tagline": "GitHub Actions workflow linter"
 		},
 		{
@@ -119,7 +119,7 @@
 			"logo": "https://jdx.dev/images/projects/communique.svg",
 			"name": "communique",
 			"repo": "jdx/communique",
-			"stars": "137",
+			"stars": "138",
 			"tagline": "AI-edited release notes"
 		},
 		{
@@ -183,39 +183,39 @@
 		}
 	],
 	"mau": {
-		"date": "2026-12-09",
-		"value": 12727136,
-		"dau": 950129
+		"date": "2026-12-10",
+		"value": 13211380,
+		"dau": 986005
 	},
-	"stars": 48019,
+	"stars": 48059,
 	"issues": {
-		"count": 26,
+		"count": 30,
 		"query": "user:jdx org:aubepkg is:public archived:false is:open is:issue -author:app/github-actions"
 	},
 	"prs": {
-		"count": 43,
+		"count": 41,
 		"query": "user:jdx org:aubepkg is:public archived:false is:open is:pr draft:false -author:app/github-actions -author:mise-en-dev -author:app/renovate NOT \"chore: release\" in:title"
 	},
 	"github": {
 		"created_at": "2010-03-04T23:56:27Z",
 		"followers": 4539,
 		"public_repos": 418,
-		"prs": 15149,
-		"prs_merged": 14286,
+		"prs": 15150,
+		"prs_merged": 14289,
 		"year": 2026,
-		"contributions_year": 24844,
-		"contributions_all": 67855,
-		"streak_current": 144,
-		"streak_longest": 144,
+		"contributions_year": 24847,
+		"contributions_all": 67858,
+		"streak_current": 145,
+		"streak_longest": 145,
 		"languages": {
-			"Rust": 77815050,
-			"Shell": 9613071,
+			"Rust": 77890797,
+			"Shell": 9631734,
 			"Go": 7776495,
 			"TypeScript": 3135134,
 			"Python": 2365535,
 			"JavaScript": 1286096,
 			"Vim Script": 1006159,
-			"PowerShell": 608741,
+			"PowerShell": 613858,
 			"Pkl": 599807,
 			"Lua": 330277,
 			"HTML": 306812,
