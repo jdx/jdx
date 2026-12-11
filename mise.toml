@@ -1,6 +1,6 @@
 [tools]
 node = "26"
-aube = "v2.11.0"
+aube = "v2.11.3"
 
 [tasks.install]
 description = "install node dependencies"
