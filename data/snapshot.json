@@ -64,7 +64,7 @@
 			"logo": "https://jdx.dev/images/projects/mr-boxington.svg",
 			"name": "mr boxington",
 			"repo": "jdx/mr-boxington",
-			"stars": "924",
+			"stars": "938",
 			"tagline": "a shared Rust build cache"
 		},
 		{
@@ -187,9 +187,9 @@
 		"value": 13211380,
 		"dau": 986005
 	},
-	"stars": 48060,
+	"stars": 48089,
 	"issues": {
-		"count": 30,
+		"count": 36,
 		"query": "user:jdx org:aubepkg is:public archived:false is:open is:issue -author:app/github-actions"
 	},
 	"prs": {
@@ -198,7 +198,7 @@
 	},
 	"github": {
 		"created_at": "2010-03-04T23:56:27Z",
-		"followers": 4539,
+		"followers": 4543,
 		"public_repos": 418,
 		"prs": 15150,
 		"prs_merged": 14289,
