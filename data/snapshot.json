@@ -183,30 +183,30 @@
 		}
 	],
 	"mau": {
-		"date": "2026-12-10",
-		"value": 13211380,
-		"dau": 986005
+		"date": "2026-12-11",
+		"value": 13587084,
+		"dau": 829539
 	},
-	"stars": 48089,
+	"stars": 48099,
 	"issues": {
 		"count": 36,
 		"query": "user:jdx org:aubepkg is:public archived:false is:open is:issue -author:app/github-actions"
 	},
 	"prs": {
-		"count": 41,
+		"count": 42,
 		"query": "user:jdx org:aubepkg is:public archived:false is:open is:pr draft:false -author:app/github-actions -author:mise-en-dev -author:app/renovate NOT \"chore: release\" in:title"
 	},
 	"github": {
 		"created_at": "2010-03-04T23:56:27Z",
-		"followers": 4543,
+		"followers": 4545,
 		"public_repos": 418,
-		"prs": 15150,
+		"prs": 15151,
 		"prs_merged": 14289,
 		"year": 2026,
 		"contributions_year": 24847,
 		"contributions_all": 67858,
-		"streak_current": 145,
-		"streak_longest": 145,
+		"streak_current": 146,
+		"streak_longest": 146,
 		"languages": {
 			"Rust": 77890797,
 			"Shell": 9631734,
