@@ -64,7 +64,7 @@
 			"logo": "https://jdx.dev/images/projects/mr-boxington.svg",
 			"name": "mr boxington",
 			"repo": "jdx/mr-boxington",
-			"stars": "938",
+			"stars": "941",
 			"tagline": "a shared Rust build cache"
 		},
 		{
@@ -86,7 +86,7 @@
 			"logo": "https://jdx.dev/images/projects/jactionlint.svg",
 			"name": "jactionlint",
 			"repo": "jdx/jactionlint",
-			"stars": "381",
+			"stars": "382",
 			"tagline": "GitHub Actions workflow linter"
 		},
 		{
@@ -183,40 +183,40 @@
 		}
 	],
 	"mau": {
-		"date": "2026-12-11",
-		"value": 13587084,
-		"dau": 829539
+		"date": "2026-12-12",
+		"value": 13467323,
+		"dau": 392930
 	},
-	"stars": 48099,
+	"stars": 48141,
 	"issues": {
-		"count": 36,
-		"query": "user:jdx org:aubepkg is:public archived:false is:open is:issue -author:app/github-actions"
+		"count": 17,
+		"query": "user:jdx org:aubepkg is:public archived:false is:open is:issue"
 	},
 	"prs": {
-		"count": 42,
+		"count": 51,
 		"query": "user:jdx org:aubepkg is:public archived:false is:open is:pr draft:false -author:app/github-actions -author:mise-en-dev -author:app/renovate NOT \"chore: release\" in:title"
 	},
 	"github": {
 		"created_at": "2010-03-04T23:56:27Z",
-		"followers": 4545,
+		"followers": 4546,
 		"public_repos": 418,
-		"prs": 15151,
-		"prs_merged": 14289,
+		"prs": 15248,
+		"prs_merged": 14371,
 		"year": 2026,
-		"contributions_year": 24847,
-		"contributions_all": 67858,
-		"streak_current": 146,
-		"streak_longest": 146,
+		"contributions_year": 24933,
+		"contributions_all": 67944,
+		"streak_current": 148,
+		"streak_longest": 148,
 		"languages": {
-			"Rust": 77890797,
-			"Shell": 9631734,
+			"Rust": 78310769,
+			"Shell": 9700118,
 			"Go": 7776495,
-			"TypeScript": 3135134,
-			"Python": 2365535,
-			"JavaScript": 1286096,
+			"TypeScript": 3136737,
+			"Python": 2369930,
+			"JavaScript": 1290161,
 			"Vim Script": 1006159,
 			"PowerShell": 613858,
-			"Pkl": 599807,
+			"Pkl": 609334,
 			"Lua": 330277,
 			"HTML": 306812,
 			"C": 282267,
