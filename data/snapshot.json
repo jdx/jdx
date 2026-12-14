@@ -64,7 +64,7 @@
 			"logo": "https://jdx.dev/images/projects/mr-boxington.svg",
 			"name": "mr boxington",
 			"repo": "jdx/mr-boxington",
-			"stars": "941",
+			"stars": "948",
 			"tagline": "a shared Rust build cache"
 		},
 		{
@@ -86,7 +86,7 @@
 			"logo": "https://jdx.dev/images/projects/jactionlint.svg",
 			"name": "jactionlint",
 			"repo": "jdx/jactionlint",
-			"stars": "382",
+			"stars": "383",
 			"tagline": "GitHub Actions workflow linter"
 		},
 		{
@@ -183,46 +183,46 @@
 		}
 	],
 	"mau": {
-		"date": "2026-12-12",
-		"value": 13467323,
-		"dau": 392930
+		"date": "2026-12-13",
+		"value": 13086806,
+		"dau": 298646
 	},
-	"stars": 48141,
+	"stars": 48189,
 	"issues": {
-		"count": 17,
+		"count": 8,
 		"query": "user:jdx org:aubepkg is:public archived:false is:open is:issue"
 	},
 	"prs": {
-		"count": 51,
+		"count": 24,
 		"query": "user:jdx org:aubepkg is:public archived:false is:open is:pr draft:false -author:app/github-actions -author:mise-en-dev -author:app/renovate NOT \"chore: release\" in:title"
 	},
 	"github": {
 		"created_at": "2010-03-04T23:56:27Z",
-		"followers": 4546,
+		"followers": 4550,
 		"public_repos": 418,
-		"prs": 15248,
-		"prs_merged": 14371,
+		"prs": 15368,
+		"prs_merged": 14508,
 		"year": 2026,
-		"contributions_year": 24933,
-		"contributions_all": 67944,
+		"contributions_year": 25075,
+		"contributions_all": 68086,
 		"streak_current": 148,
 		"streak_longest": 148,
 		"languages": {
-			"Rust": 78310769,
-			"Shell": 9700118,
-			"Go": 7776495,
-			"TypeScript": 3136737,
-			"Python": 2369930,
-			"JavaScript": 1290161,
+			"Rust": 79489697,
+			"Shell": 9985334,
+			"Go": 7864957,
+			"TypeScript": 3232127,
+			"Python": 2387893,
+			"JavaScript": 1369955,
 			"Vim Script": 1006159,
-			"PowerShell": 613858,
-			"Pkl": 609334,
-			"Lua": 330277,
-			"HTML": 306812,
+			"PowerShell": 614409,
+			"Pkl": 609902,
+			"Lua": 332997,
 			"C": 282267,
+			"HTML": 280805,
 			"CSS": 253257,
 			"Astro": 203392,
-			"Ruby": 182480,
+			"Ruby": 186101,
 			"Luau": 174249,
 			"Vue": 143936,
 			"Objective-C++": 121345,
