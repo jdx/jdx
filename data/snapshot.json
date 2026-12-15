@@ -9,7 +9,7 @@
 			"logo": "https://jdx.dev/images/projects/mise.svg",
 			"name": "mise",
 			"repo": "jdx/mise",
-			"stars": "37k",
+			"stars": "37.1k",
 			"tagline": "dev tools, env vars, and tasks"
 		},
 		{
@@ -64,7 +64,7 @@
 			"logo": "https://jdx.dev/images/projects/mr-boxington.svg",
 			"name": "mr boxington",
 			"repo": "jdx/mr-boxington",
-			"stars": "948",
+			"stars": "957",
 			"tagline": "a shared Rust build cache"
 		},
 		{
@@ -75,7 +75,7 @@
 			"logo": "https://jdx.dev/images/projects/pitchfork.png",
 			"name": "pitchfork",
 			"repo": "jdx/pitchfork",
-			"stars": "740",
+			"stars": "741",
 			"tagline": "daemons with DX"
 		},
 		{
@@ -86,7 +86,7 @@
 			"logo": "https://jdx.dev/images/projects/jactionlint.svg",
 			"name": "jactionlint",
 			"repo": "jdx/jactionlint",
-			"stars": "383",
+			"stars": "397",
 			"tagline": "GitHub Actions workflow linter"
 		},
 		{
@@ -187,37 +187,37 @@
 		"value": 13086806,
 		"dau": 298646
 	},
-	"stars": 48189,
+	"stars": 48253,
 	"issues": {
-		"count": 8,
+		"count": 9,
 		"query": "user:jdx org:aubepkg is:public archived:false is:open is:issue"
 	},
 	"prs": {
-		"count": 24,
+		"count": 64,
 		"query": "user:jdx org:aubepkg is:public archived:false is:open is:pr draft:false -author:app/github-actions -author:mise-en-dev -author:app/renovate NOT \"chore: release\" in:title"
 	},
 	"github": {
 		"created_at": "2010-03-04T23:56:27Z",
-		"followers": 4550,
+		"followers": 4555,
 		"public_repos": 418,
-		"prs": 15368,
-		"prs_merged": 14508,
+		"prs": 15433,
+		"prs_merged": 14535,
 		"year": 2026,
-		"contributions_year": 25075,
-		"contributions_all": 68086,
-		"streak_current": 148,
-		"streak_longest": 148,
+		"contributions_year": 25105,
+		"contributions_all": 68116,
+		"streak_current": 149,
+		"streak_longest": 149,
 		"languages": {
-			"Rust": 79489697,
-			"Shell": 9985334,
+			"Rust": 79252850,
+			"Shell": 10047948,
 			"Go": 7864957,
-			"TypeScript": 3232127,
+			"TypeScript": 3245197,
 			"Python": 2387893,
 			"JavaScript": 1369955,
 			"Vim Script": 1006159,
-			"PowerShell": 614409,
-			"Pkl": 609902,
-			"Lua": 332997,
+			"PowerShell": 616998,
+			"Pkl": 611654,
+			"Lua": 309656,
 			"C": 282267,
 			"HTML": 280805,
 			"CSS": 253257,
@@ -227,19 +227,17 @@
 			"Vue": 143936,
 			"Objective-C++": 121345,
 			"Roff": 69855,
-			"Dockerfile": 40523,
+			"Dockerfile": 40521,
 			"Assembly": 39003,
-			"Nix": 30694,
 			"C++": 28605,
 			"Linker Script": 24748,
+			"Nix": 20250,
 			"Less": 10634,
 			"HCL": 9698,
-			"Just": 8857,
 			"Objective-C": 8142,
 			"CMake": 5430,
 			"Tape": 5272,
 			"Xonsh": 5036,
-			"Nushell": 4327,
 			"WebAssembly": 3326,
 			"Swift": 3164,
 			"Inno Setup": 2466,
@@ -249,7 +247,6 @@
 			"Go Template": 621,
 			"CoffeeScript": 280,
 			"Batchfile": 233,
-			"Brainfuck": 176,
 			"Standard ML": 96,
 			"GDB": 2
 		}
