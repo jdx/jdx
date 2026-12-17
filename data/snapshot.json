@@ -187,31 +187,31 @@
 		"value": 13872950,
 		"dau": 970364
 	},
-	"stars": 48398,
+	"stars": 48423,
 	"issues": {
-		"count": 3,
+		"count": 5,
 		"query": "user:jdx org:aubepkg is:public archived:false is:open is:issue"
 	},
 	"prs": {
-		"count": 29,
-		"query": "user:jdx org:aubepkg is:public archived:false is:open is:pr draft:false -author:app/dependabot -author:mise-en-dev -author:app/renovate NOT \"chore: release\" in:title"
+		"count": 21,
+		"query": "user:jdx org:aubepkg is:public archived:false is:open is:pr draft:false -author:mise-en-dev -author:app/renovate NOT \"chore: release\" in:title"
 	},
 	"github": {
 		"created_at": "2010-03-04T23:56:27Z",
 		"followers": 4559,
 		"public_repos": 419,
-		"prs": 15818,
-		"prs_merged": 14928,
+		"prs": 15961,
+		"prs_merged": 15037,
 		"year": 2026,
-		"contributions_year": 25507,
-		"contributions_all": 68518,
+		"contributions_year": 25616,
+		"contributions_all": 68627,
 		"streak_current": 151,
 		"streak_longest": 151,
 		"languages": {
-			"Rust": 94252278,
-			"Shell": 10343301,
+			"Rust": 95101724,
+			"Shell": 10349465,
 			"TypeScript": 3373629,
-			"Python": 2572376,
+			"Python": 2668655,
 			"JavaScript": 1375977,
 			"Vim Script": 1006159,
 			"Go": 777376,
