@@ -64,7 +64,7 @@
 			"logo": "https://jdx.dev/images/projects/mr-boxington.svg",
 			"name": "mr boxington",
 			"repo": "jdx/mr-boxington",
-			"stars": "961",
+			"stars": "964",
 			"tagline": "a shared Rust build cache"
 		},
 		{
@@ -86,7 +86,7 @@
 			"logo": "https://jdx.dev/images/projects/jactionlint.svg",
 			"name": "jactionlint",
 			"repo": "jdx/jactionlint",
-			"stars": "401",
+			"stars": "402",
 			"tagline": "GitHub Actions workflow linter"
 		},
 		{
@@ -119,7 +119,7 @@
 			"logo": "https://jdx.dev/images/projects/communique.svg",
 			"name": "communique",
 			"repo": "jdx/communique",
-			"stars": "139",
+			"stars": "140",
 			"tagline": "AI-edited release notes"
 		},
 		{
@@ -183,40 +183,40 @@
 		}
 	],
 	"mau": {
-		"date": "2026-12-15",
-		"value": 13787521,
-		"dau": 913081
+		"date": "2026-12-16",
+		"value": 13872950,
+		"dau": 970364
 	},
-	"stars": 48324,
+	"stars": 48342,
 	"issues": {
-		"count": 3,
+		"count": 5,
 		"query": "user:jdx org:aubepkg is:public archived:false is:open is:issue"
 	},
 	"prs": {
-		"count": 41,
-		"query": "user:jdx org:aubepkg is:public archived:false is:open is:pr draft:false -author:mise-en-dev -author:app/renovate NOT \"chore: release\" in:title"
+		"count": 46,
+		"query": "user:jdx org:aubepkg is:public archived:false is:open is:pr draft:false -author:app/dependabot -author:mise-en-dev -author:app/renovate NOT \"chore: release\" in:title"
 	},
 	"github": {
 		"created_at": "2010-03-04T23:56:27Z",
 		"followers": 4557,
 		"public_repos": 419,
-		"prs": 15624,
-		"prs_merged": 14740,
+		"prs": 15704,
+		"prs_merged": 14811,
 		"year": 2026,
-		"contributions_year": 25328,
-		"contributions_all": 68339,
-		"streak_current": 150,
-		"streak_longest": 150,
+		"contributions_year": 25412,
+		"contributions_all": 68423,
+		"streak_current": 151,
+		"streak_longest": 151,
 		"languages": {
-			"Rust": 81477013,
-			"Shell": 10262947,
+			"Rust": 82642967,
+			"Shell": 10292669,
 			"Go": 7867534,
-			"TypeScript": 3245197,
-			"Python": 2443328,
-			"JavaScript": 1369955,
+			"TypeScript": 3306740,
+			"Python": 2508819,
+			"JavaScript": 1374882,
 			"Vim Script": 1006159,
 			"PowerShell": 624591,
-			"Pkl": 617949,
+			"Pkl": 617878,
 			"Lua": 309656,
 			"C": 282267,
 			"HTML": 280805,
