@@ -9,7 +9,7 @@
 			"logo": "https://jdx.dev/images/projects/mise.svg",
 			"name": "mise",
 			"repo": "jdx/mise",
-			"stars": "37.1k",
+			"stars": "37.2k",
 			"tagline": "dev tools, env vars, and tasks"
 		},
 		{
@@ -64,7 +64,7 @@
 			"logo": "https://jdx.dev/images/projects/mr-boxington.svg",
 			"name": "mr boxington",
 			"repo": "jdx/mr-boxington",
-			"stars": "964",
+			"stars": "1k",
 			"tagline": "a shared Rust build cache"
 		},
 		{
@@ -75,18 +75,18 @@
 			"logo": "https://jdx.dev/images/projects/pitchfork.png",
 			"name": "pitchfork",
 			"repo": "jdx/pitchfork",
-			"stars": "742",
+			"stars": "743",
 			"tagline": "daemons with DX"
 		},
 		{
 			"description": "A static checker for GitHub Actions workflow files.",
-			"href": "https://github.com/jdx/jactionlint",
-			"install": "mise use -g jactionlint",
-			"kind": "Go CLI",
+			"href": "https://github.com/jdx/arbitre",
+			"install": "mise use -g arbitre",
+			"kind": "Rust CLI",
 			"logo": "https://jdx.dev/images/projects/jactionlint.svg",
-			"name": "jactionlint",
-			"repo": "jdx/jactionlint",
-			"stars": "402",
+			"name": "arbitre",
+			"repo": "jdx/arbitre",
+			"stars": "441",
 			"tagline": "GitHub Actions workflow linter"
 		},
 		{
@@ -119,7 +119,7 @@
 			"logo": "https://jdx.dev/images/projects/communique.svg",
 			"name": "communique",
 			"repo": "jdx/communique",
-			"stars": "140",
+			"stars": "141",
 			"tagline": "AI-edited release notes"
 		},
 		{
@@ -187,36 +187,36 @@
 		"value": 13865025,
 		"dau": 933619
 	},
-	"stars": 48491,
+	"stars": 48525,
 	"issues": {
-		"count": 8,
+		"count": 3,
 		"query": "user:jdx org:aubepkg is:public archived:false is:open is:issue"
 	},
 	"prs": {
-		"count": 48,
-		"query": "user:jdx org:aubepkg is:public archived:false is:open is:pr draft:false -author:app/dependabot -author:mise-en-dev -author:app/renovate NOT \"chore: release\" in:title"
+		"count": 24,
+		"query": "user:jdx org:aubepkg is:public archived:false is:open is:pr draft:false -author:mise-en-dev -author:app/renovate NOT \"chore: release\" in:title"
 	},
 	"github": {
 		"created_at": "2010-03-04T23:56:27Z",
-		"followers": 4566,
+		"followers": 4571,
 		"public_repos": 419,
-		"prs": 16119,
-		"prs_merged": 15142,
+		"prs": 16224,
+		"prs_merged": 15257,
 		"year": 2026,
-		"contributions_year": 25721,
-		"contributions_all": 68732,
+		"contributions_year": 25841,
+		"contributions_all": 68852,
 		"streak_current": 152,
 		"streak_longest": 152,
 		"languages": {
-			"Rust": 95998311,
-			"Shell": 10378389,
+			"Rust": 96580958,
+			"Shell": 10404688,
 			"TypeScript": 3373629,
-			"Python": 2826579,
+			"Python": 2905567,
 			"JavaScript": 1375977,
 			"Vim Script": 1006159,
 			"Go": 777376,
 			"PowerShell": 626674,
-			"Pkl": 617601,
+			"Pkl": 621712,
 			"Lua": 309656,
 			"HTML": 286839,
 			"C": 282267,
@@ -227,7 +227,7 @@
 			"Vue": 143936,
 			"Objective-C++": 122871,
 			"Roff": 69855,
-			"Dockerfile": 41162,
+			"Dockerfile": 41150,
 			"Assembly": 39003,
 			"C++": 28605,
 			"Nix": 25027,
