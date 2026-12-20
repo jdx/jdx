@@ -34,11 +34,11 @@ text{font-family:'JBM',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font
 <text x="28" y="32" class="dim" style="font-size:11px">a specification for CLIs</text>
 <rect x="180" y="7" width="170.0" height="11" fill="#11161d"/>
 <g class="bar" style="animation-delay:0.80s">
-<rect x="180" y="7" width="15.8" height="11" fill="#e3b341" filter="url(#g)" opacity=".55"/>
-<rect x="180" y="7" width="15.8" height="11" fill="url(#bar)"/>
+<rect x="180" y="7" width="14.3" height="11" fill="#e3b341" filter="url(#g)" opacity=".55"/>
+<rect x="180" y="7" width="14.3" height="11" fill="url(#bar)"/>
 </g>
-<text class="lbl" x="201.8" y="17.5" font-weight="700" fill="#e3b341" style="font-size:13px;animation-delay:1.25s">+23</text>
-<g fill="#e3b341" opacity=".75"><rect x="356" y="29.3" width="1.5" height="3.7"/><rect x="358" y="29.3" width="1.5" height="3.7"/><rect x="360" y="29.3" width="1.5" height="3.7"/><rect x="362" y="25.7" width="1.5" height="7.3"/><rect x="364" y="25.7" width="1.5" height="7.3"/><rect x="372" y="29.3" width="1.5" height="3.7"/><rect x="378" y="22.0" width="1.5" height="11.0"/><rect x="384" y="25.7" width="1.5" height="7.3"/><rect x="388" y="22.0" width="1.5" height="11.0"/><rect x="390" y="29.3" width="1.5" height="3.7"/><rect x="392" y="25.7" width="1.5" height="7.3"/><rect x="394" y="29.3" width="1.5" height="3.7"/><rect x="402" y="29.3" width="1.5" height="3.7"/><rect x="404" y="25.7" width="1.5" height="7.3"/><rect x="406" y="29.3" width="1.5" height="3.7"/><rect x="408" y="29.3" width="1.5" height="3.7"/></g>
+<text class="lbl" x="200.3" y="17.5" font-weight="700" fill="#e3b341" style="font-size:13px;animation-delay:1.25s">+23</text>
+<g fill="#e3b341" opacity=".75"><rect x="354" y="29.3" width="1.5" height="3.7"/><rect x="356" y="29.3" width="1.5" height="3.7"/><rect x="358" y="29.3" width="1.5" height="3.7"/><rect x="360" y="25.7" width="1.5" height="7.3"/><rect x="362" y="25.7" width="1.5" height="7.3"/><rect x="370" y="29.3" width="1.5" height="3.7"/><rect x="376" y="22.0" width="1.5" height="11.0"/><rect x="382" y="25.7" width="1.5" height="7.3"/><rect x="386" y="22.0" width="1.5" height="11.0"/><rect x="388" y="29.3" width="1.5" height="3.7"/><rect x="390" y="25.7" width="1.5" height="7.3"/><rect x="392" y="29.3" width="1.5" height="3.7"/><rect x="400" y="29.3" width="1.5" height="3.7"/><rect x="402" y="25.7" width="1.5" height="7.3"/><rect x="404" y="29.3" width="1.5" height="3.7"/><rect x="406" y="29.3" width="1.5" height="3.7"/></g>
 </g>
 <path d="M10 0V40M430 0V40" fill="none" stroke="#00d9ff" stroke-width="1.2"/>
 <g fill="none" stroke="#00d9ff" stroke-width="2"></g>
