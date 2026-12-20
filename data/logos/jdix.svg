@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="jdix-bg" x1="12" y1="8" x2="116" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#192436"/>
+      <stop offset="100%" stop-color="#0d131d"/>
+    </linearGradient>
+    <linearGradient id="jdix-ice" x1="20" y1="14" x2="108" y2="114" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8de2d5"/>
+      <stop offset="50%" stop-color="#58b4ff"/>
+      <stop offset="100%" stop-color="#3b7be0"/>
+    </linearGradient>
+    <linearGradient id="jdix-facet" x1="64" y1="18" x2="64" y2="110" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9ee8dc" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#4e9cf6" stop-opacity="0.85"/>
+    </linearGradient>
+  </defs>
+  <polygon points="64,6 114,35 114,93 64,122 14,93 14,35" fill="url(#jdix-bg)" stroke="url(#jdix-ice)" stroke-width="4.5" stroke-linejoin="round"/>
+  <!-- Three interlocking crystalline arms forming a clean hexagonal flake -->
+  <g stroke="url(#jdix-facet)" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M64 24 V104"/>
+    <path d="M29.4 44 L98.6 84"/>
+    <path d="M98.6 44 L29.4 84"/>
+    <path d="M52 34 L64 42 L76 34"/>
+    <path d="M52 94 L64 86 L76 94"/>
+    <path d="M35 58 L46 53 L43 41"/>
+    <path d="M93 70 L82 75 L85 87"/>
+    <path d="M93 58 L82 53 L85 41"/>
+    <path d="M35 70 L46 75 L43 87"/>
+  </g>
+  <polygon points="64,49 77,56.5 77,71.5 64,79 51,71.5 51,56.5" fill="#0f1520" stroke="#8de2d5" stroke-width="3.5" stroke-linejoin="round"/>
+  <circle cx="64" cy="64" r="5.5" fill="#58b4ff"/>
+</svg>
