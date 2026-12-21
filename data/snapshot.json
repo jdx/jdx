@@ -194,33 +194,33 @@
 		}
 	],
 	"mau": {
-		"date": "2026-12-19",
-		"value": 13554418,
-		"dau": 388448
+		"date": "2026-12-20",
+		"value": 13350331,
+		"dau": 311465
 	},
-	"stars": 48721,
+	"stars": 48762,
 	"issues": {
-		"count": 14,
+		"count": 26,
 		"query": "user:jdx org:aubepkg is:public archived:false is:open is:issue"
 	},
 	"prs": {
-		"count": 8,
-		"query": "user:jdx org:aubepkg is:public archived:false is:open is:pr draft:false -author:app/dependabot -author:app/jdx-aube-lock -author:mise-en-dev -author:app/renovate NOT \"chore: release\" in:title"
+		"count": 15,
+		"query": "user:jdx org:aubepkg is:public archived:false is:open is:pr draft:false -author:app/dependabot -author:app/jdx-aube-lock -author:app/renovate NOT \"chore: release\" in:title"
 	},
 	"github": {
 		"created_at": "2010-03-04T23:56:27Z",
-		"followers": 4577,
+		"followers": 4580,
 		"public_repos": 419,
-		"prs": 16580,
-		"prs_merged": 15612,
+		"prs": 16613,
+		"prs_merged": 15637,
 		"year": 2026,
-		"contributions_year": 26313,
-		"contributions_all": 69324,
-		"streak_current": 154,
-		"streak_longest": 154,
+		"contributions_year": 26338,
+		"contributions_all": 69349,
+		"streak_current": 155,
+		"streak_longest": 155,
 		"languages": {
-			"Rust": 103295900,
-			"Shell": 10755178,
+			"Rust": 103550459,
+			"Shell": 10765114,
 			"TypeScript": 3380730,
 			"Python": 3186491,
 			"JavaScript": 1376501,
