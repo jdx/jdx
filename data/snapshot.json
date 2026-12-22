@@ -9,7 +9,7 @@
 			"logo": "https://jdx.dev/images/projects/mise.svg",
 			"name": "mise",
 			"repo": "jdx/mise",
-			"stars": "37.2k",
+			"stars": "37.3k",
 			"tagline": "dev tools, env vars, and tasks"
 		},
 		{
@@ -46,17 +46,6 @@
 			"tagline": "fast git hooks and lints"
 		},
 		{
-			"description": "A CLI specification for generating docs, completions, and parsers.",
-			"href": "https://usage.jdx.dev",
-			"install": "mise use -g usage",
-			"kind": "Rust spec",
-			"logo": "https://jdx.dev/images/projects/usage.svg",
-			"name": "usage",
-			"repo": "jdx/usage",
-			"stars": "1.1k",
-			"tagline": "a specification for CLIs"
-		},
-		{
 			"description": "Share compiled Rust work across worktrees and CI with automatic cache pruning.",
 			"href": "https://mr-boxington.jdx.dev",
 			"install": "mise use -g mbx",
@@ -68,6 +57,17 @@
 			"tagline": "a shared Rust build cache"
 		},
 		{
+			"description": "A CLI specification for generating docs, completions, and parsers.",
+			"href": "https://usage.jdx.dev",
+			"install": "mise use -g usage",
+			"kind": "Rust spec",
+			"logo": "https://jdx.dev/images/projects/usage.svg",
+			"name": "usage",
+			"repo": "jdx/usage",
+			"stars": "1.1k",
+			"tagline": "a specification for CLIs"
+		},
+		{
 			"description": "Daemons with DX: long-running development processes with supervision.",
 			"href": "https://pitchfork.jdx.dev",
 			"install": "mise use -g pitchfork",
@@ -75,7 +75,7 @@
 			"logo": "https://jdx.dev/images/projects/pitchfork.png",
 			"name": "pitchfork",
 			"repo": "jdx/pitchfork",
-			"stars": "745",
+			"stars": "746",
 			"tagline": "daemons with DX"
 		},
 		{
@@ -86,7 +86,7 @@
 			"logo": "https://jdx.dev/images/projects/jactionlint.svg",
 			"name": "arbitre",
 			"repo": "jdx/arbitre",
-			"stars": "481",
+			"stars": "491",
 			"tagline": "GitHub Actions workflow linter"
 		},
 		{
@@ -97,7 +97,7 @@
 			"logo": "https://jdx.dev/images/projects/demand.svg",
 			"name": "demand",
 			"repo": "jdx/demand",
-			"stars": "275",
+			"stars": "276",
 			"tagline": "prompts for Rust CLIs"
 		},
 		{
@@ -108,7 +108,7 @@
 			"logo": "https://jdx.dev/images/projects/packslip.svg",
 			"name": "packslip",
 			"repo": "jdx/packslip",
-			"stars": "239",
+			"stars": "240",
 			"tagline": "signed release manifests"
 		},
 		{
@@ -121,6 +121,17 @@
 			"repo": "jdx/communique",
 			"stars": "142",
 			"tagline": "AI-edited release notes"
+		},
+		{
+			"description": "A clean-room MIT reimplementation of Nix in Rust — no daemon, no root, no /nix.",
+			"href": "https://jdix.jdx.dev",
+			"install": "mise use -g jdix",
+			"kind": "Rust CLI",
+			"logo": "https://jdx.dev/images/projects/jdix.svg",
+			"name": "jdix",
+			"repo": "jdx/jdix",
+			"stars": "105",
+			"tagline": "Nix without Nix"
 		},
 		{
 			"description": "Benchmark CLIs and track performance over time.",
@@ -143,17 +154,6 @@
 			"repo": "jdx/ruby",
 			"stars": "47",
 			"tagline": "precompiled Rubies"
-		},
-		{
-			"description": "A clean-room MIT reimplementation of Nix in Rust — no daemon, no root, no /nix.",
-			"href": "https://jdix.jdx.dev",
-			"install": "mise use -g jdix",
-			"kind": "Rust CLI",
-			"logo": "https://jdx.dev/images/projects/jdix.svg",
-			"name": "jdix",
-			"repo": "jdx/jdix",
-			"stars": "24",
-			"tagline": "Nix without Nix"
 		}
 	],
 	"posts": [
@@ -194,50 +194,50 @@
 		}
 	],
 	"mau": {
-		"date": "2026-12-20",
-		"value": 13350331,
-		"dau": 311465
+		"date": "2026-12-21",
+		"value": 13672032,
+		"dau": 750516
 	},
-	"stars": 48846,
+	"stars": 48957,
 	"issues": {
-		"count": 30,
+		"count": 31,
 		"query": "user:jdx org:aubepkg is:public archived:false is:open is:issue"
 	},
 	"prs": {
-		"count": 34,
-		"query": "user:jdx org:aubepkg is:public archived:false is:open is:pr draft:false -author:app/github-actions -author:app/jdx-aube-lock -author:mise-en-dev -author:app/renovate NOT \"chore: release\" in:title"
+		"count": 129,
+		"query": "user:jdx org:aubepkg is:public archived:false is:open is:pr draft:false -author:app/dependabot -author:app/jdx-aube-lock -author:mise-en-dev -author:app/renovate NOT \"chore: release\" in:title"
 	},
 	"github": {
 		"created_at": "2010-03-04T23:56:27Z",
-		"followers": 4588,
+		"followers": 4589,
 		"public_repos": 419,
-		"prs": 16649,
-		"prs_merged": 15652,
+		"prs": 16775,
+		"prs_merged": 15680,
 		"year": 2026,
-		"contributions_year": 26354,
-		"contributions_all": 69365,
-		"streak_current": 155,
-		"streak_longest": 155,
+		"contributions_year": 26385,
+		"contributions_all": 69396,
+		"streak_current": 156,
+		"streak_longest": 156,
 		"languages": {
-			"Rust": 103637346,
-			"Shell": 10765733,
+			"Rust": 103745562,
+			"Shell": 10794895,
 			"TypeScript": 3380730,
 			"Python": 3186491,
 			"JavaScript": 1378259,
 			"Vim Script": 1006159,
 			"Go": 777376,
 			"PowerShell": 626830,
-			"Pkl": 614553,
+			"Pkl": 617163,
 			"Lua": 309656,
-			"HTML": 286839,
+			"HTML": 288894,
 			"C": 282267,
 			"CSS": 253257,
 			"Astro": 203392,
-			"Ruby": 197850,
+			"Ruby": 197843,
 			"Luau": 174249,
 			"Vue": 143936,
 			"Objective-C++": 122871,
-			"Roff": 69855,
+			"Roff": 70021,
 			"Dockerfile": 41150,
 			"Assembly": 39003,
 			"Nix": 30148,

@@ -20,24 +20,24 @@ text{font-family:'JBM',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font
 <filter id="g" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="4"/></filter>
 <filter id="gl" filterUnits="userSpaceOnUse" x="0" y="0" width="100%" height="100%"><feGaussianBlur stdDeviation="4"/></filter>
 </defs>
-<path d="M16 -40V240" fill="none" stroke="#00d9ff" stroke-width="3" opacity=".55" filter="url(#glow)"/>
-<rect x="16" y="0" width="424" height="200" fill="#03040a"/>
-<rect x="16" y="0" width="424" height="200" fill="url(#grid)"/>
-<g class="ln" style="animation-delay:0.78s">
-<path d="M52 12H414L430 28V188H68L52 172Z" fill="#00d9ff" fill-opacity=".035"/>
-<path d="M52 12H414L430 28V188H68L52 172Z" fill="none" stroke="#00d9ff" stroke-opacity=".4"/>
-<path d="M414 12L430 28" stroke="#00d9ff" stroke-width="2"/>
-<image href="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgdmlld0JveD0iMCAwIDUxMiA1MTIiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJVc2FnZSBsb2dvIj4KICA8dGl0bGU+VXNhZ2U8L3RpdGxlPgogIDxkZXNjPkEgZmxhZyBiZWFyaW5nIHR3byBkYXNoZXMsIGVjaG9lZCBieSBjeWFuIGFuZCBwdXJwbGUgb2Zmc2V0IGNvcGllcyDigJQgb25lIHNwZWMsIG11bHRpcGxlIGltcGxlbWVudGF0aW9ucy48L2Rlc2M+CiAgPHJlY3Qgd2lkdGg9IjUxMiIgaGVpZ2h0PSI1MTIiIHJ4PSIxMDQiIGZpbGw9IiMwZDAyMjEiLz4KICA8cGF0aCBkPSJNMTk2IDE1NiBMNDM2IDE1NiBMMzk0IDIzMiBMNDM2IDMwOCBMMTk2IDMwOCBaIiBmaWxsPSIjMDFjZGZlIiBvcGFjaXR5PSIwLjU1Ii8+CiAgPHBhdGggZD0iTTE3OCAxNDIgTDQxOCAxNDIgTDM3NiAyMTggTDQxOCAyOTQgTDE3OCAyOTQgWiIgZmlsbD0iI2I5NjdmZiIgb3BhY2l0eT0iMC41NSIvPgogIDxwYXRoIGQ9Ik0xNjAgMTI4IEw0MDAgMTI4IEwzNTggMjA0IEw0MDAgMjgwIEwxNjAgMjgwIFoiIGZpbGw9IiNmZjJkOTUiLz4KICA8cmVjdCB4PSIxOTYiIHk9IjE5MCIgd2lkdGg9IjYwIiBoZWlnaHQ9IjI2IiByeD0iMTMiIGZpbGw9IiMwZDAyMjEiLz4KICA8cmVjdCB4PSIyNzYiIHk9IjE5MCIgd2lkdGg9IjYwIiBoZWlnaHQ9IjI2IiByeD0iMTMiIGZpbGw9IiMwZDAyMjEiLz4KICA8bGluZSB4MT0iMTUwIiB5MT0iMTEyIiB4Mj0iMTUwIiB5Mj0iNDAwIiBzdHJva2U9IiNmNWYwZmYiIHN0cm9rZS13aWR0aD0iMjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgo8L3N2Zz4K" x="70" y="30" width="20" height="20"/>
-<text x="98" y="46" font-weight="700" fill="#00d9ff" filter="url(#g)" opacity=".6" style="font-size:17px">usage</text>
-<text x="98" y="46" font-weight="700" class="cy" style="font-size:17px">usage</text>
-<path d="M160.0 43l8-8M162.0 35h6v6" fill="none" stroke="#00d9ff" stroke-width="1.6"/>
-<rect x="70" y="58" width="84.4" height="18" fill="none" stroke="#ff2bd6" stroke-opacity=".8"/>
-<text x="78" y="71" letter-spacing="1" fill="#ff2bd6" style="font-size:11px">RUST SPEC</text>
-<text x="70" y="100" class="fg" style="font-size:13px">A CLI specification for generating docs,</text>
-<text x="70" y="120" class="fg" style="font-size:13px">completions, and parsers.</text>
-<text x="70" y="170" class="dim" style="font-size:12px"><tspan class="gr">$</tspan> mise use -g usage</text>
-<path transform="translate(363.2 158) scale(.55)" d="M10 0l2.9 6.6 7.1.6-5.4 4.7 1.6 7L10 15.2 3.8 18.9l1.6-7L0 7.2l7.1-.6z" fill="#e3b341"/>
-<text x="412" y="170" text-anchor="end" class="dim" style="font-size:12px">1.1k</text>
+<path d="M424 -40V240" fill="none" stroke="#00d9ff" stroke-width="3" opacity=".55" filter="url(#glow)"/>
+<rect x="0" y="0" width="424" height="200" fill="#03040a"/>
+<rect x="0" y="0" width="424" height="200" fill="url(#grid)"/>
+<g class="ln" style="animation-delay:0.90s">
+<path d="M10 12H372L388 28V188H26L10 172Z" fill="#00d9ff" fill-opacity=".035"/>
+<path d="M10 12H372L388 28V188H26L10 172Z" fill="none" stroke="#00d9ff" stroke-opacity=".4"/>
+<path d="M372 12L388 28" stroke="#00d9ff" stroke-width="2"/>
+<image href="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgdmlld0JveD0iMCAwIDUxMiA1MTIiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJVc2FnZSBsb2dvIj4KICA8dGl0bGU+VXNhZ2U8L3RpdGxlPgogIDxkZXNjPkEgZmxhZyBiZWFyaW5nIHR3byBkYXNoZXMsIGVjaG9lZCBieSBjeWFuIGFuZCBwdXJwbGUgb2Zmc2V0IGNvcGllcyDigJQgb25lIHNwZWMsIG11bHRpcGxlIGltcGxlbWVudGF0aW9ucy48L2Rlc2M+CiAgPHJlY3Qgd2lkdGg9IjUxMiIgaGVpZ2h0PSI1MTIiIHJ4PSIxMDQiIGZpbGw9IiMwZDAyMjEiLz4KICA8cGF0aCBkPSJNMTk2IDE1NiBMNDM2IDE1NiBMMzk0IDIzMiBMNDM2IDMwOCBMMTk2IDMwOCBaIiBmaWxsPSIjMDFjZGZlIiBvcGFjaXR5PSIwLjU1Ii8+CiAgPHBhdGggZD0iTTE3OCAxNDIgTDQxOCAxNDIgTDM3NiAyMTggTDQxOCAyOTQgTDE3OCAyOTQgWiIgZmlsbD0iI2I5NjdmZiIgb3BhY2l0eT0iMC41NSIvPgogIDxwYXRoIGQ9Ik0xNjAgMTI4IEw0MDAgMTI4IEwzNTggMjA0IEw0MDAgMjgwIEwxNjAgMjgwIFoiIGZpbGw9IiNmZjJkOTUiLz4KICA8cmVjdCB4PSIxOTYiIHk9IjE5MCIgd2lkdGg9IjYwIiBoZWlnaHQ9IjI2IiByeD0iMTMiIGZpbGw9IiMwZDAyMjEiLz4KICA8cmVjdCB4PSIyNzYiIHk9IjE5MCIgd2lkdGg9IjYwIiBoZWlnaHQ9IjI2IiByeD0iMTMiIGZpbGw9IiMwZDAyMjEiLz4KICA8bGluZSB4MT0iMTUwIiB5MT0iMTEyIiB4Mj0iMTUwIiB5Mj0iNDAwIiBzdHJva2U9IiNmNWYwZmYiIHN0cm9rZS13aWR0aD0iMjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgo8L3N2Zz4K" x="28" y="30" width="20" height="20"/>
+<text x="56" y="46" font-weight="700" fill="#00d9ff" filter="url(#g)" opacity=".6" style="font-size:17px">usage</text>
+<text x="56" y="46" font-weight="700" class="cy" style="font-size:17px">usage</text>
+<path d="M118.0 43l8-8M120.0 35h6v6" fill="none" stroke="#00d9ff" stroke-width="1.6"/>
+<rect x="28" y="58" width="84.4" height="18" fill="none" stroke="#ff2bd6" stroke-opacity=".8"/>
+<text x="36" y="71" letter-spacing="1" fill="#ff2bd6" style="font-size:11px">RUST SPEC</text>
+<text x="28" y="100" class="fg" style="font-size:13px">A CLI specification for generating docs,</text>
+<text x="28" y="120" class="fg" style="font-size:13px">completions, and parsers.</text>
+<text x="28" y="170" class="dim" style="font-size:12px"><tspan class="gr">$</tspan> mise use -g usage</text>
+<path transform="translate(321.2 158) scale(.55)" d="M10 0l2.9 6.6 7.1.6-5.4 4.7 1.6 7L10 15.2 3.8 18.9l1.6-7L0 7.2l7.1-.6z" fill="#e3b341"/>
+<text x="370" y="170" text-anchor="end" class="dim" style="font-size:12px">1.1k</text>
 </g>
-<path d="M16 0V200" fill="none" stroke="#00d9ff" stroke-width="1.2"/>
+<path d="M424 0V200" fill="none" stroke="#00d9ff" stroke-width="1.2"/>
 </svg>
