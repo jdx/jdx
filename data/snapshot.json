@@ -194,35 +194,35 @@
 		}
 	],
 	"mau": {
-		"date": "2026-12-21",
-		"value": 13672032,
-		"dau": 750516
+		"date": "2026-12-22",
+		"value": 14123211,
+		"dau": 847365
 	},
-	"stars": 49049,
+	"stars": 49093,
 	"issues": {
-		"count": 2,
+		"count": 10,
 		"query": "user:jdx org:aubepkg is:public archived:false is:open is:issue"
 	},
 	"prs": {
-		"count": 27,
+		"count": 38,
 		"query": "user:jdx org:aubepkg is:public archived:false is:open is:pr draft:false -author:app/jdx-aube-lock -author:mise-en-dev -author:app/renovate NOT \"chore: release\" in:title"
 	},
 	"github": {
 		"created_at": "2010-03-04T23:56:27Z",
-		"followers": 4595,
+		"followers": 4596,
 		"public_repos": 419,
-		"prs": 16970,
-		"prs_merged": 15971,
+		"prs": 17041,
+		"prs_merged": 16029,
 		"year": 2026,
-		"contributions_year": 26677,
-		"contributions_all": 69688,
+		"contributions_year": 26747,
+		"contributions_all": 69758,
 		"streak_current": 157,
 		"streak_longest": 157,
 		"languages": {
-			"Rust": 107281403,
-			"Shell": 10986172,
+			"Rust": 109118596,
+			"Shell": 11014621,
 			"TypeScript": 3380730,
-			"Python": 3247693,
+			"Python": 3275325,
 			"JavaScript": 1378259,
 			"Vim Script": 1006159,
 			"Go": 777376,
@@ -238,9 +238,9 @@
 			"Vue": 143936,
 			"Objective-C++": 122871,
 			"Roff": 70021,
+			"Nix": 58697,
 			"Dockerfile": 41150,
 			"Assembly": 39003,
-			"Nix": 30148,
 			"C++": 28605,
 			"Linker Script": 24748,
 			"Less": 10634,
