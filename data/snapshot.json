@@ -75,7 +75,7 @@
 			"logo": "https://jdx.dev/images/projects/pitchfork.png",
 			"name": "pitchfork",
 			"repo": "jdx/pitchfork",
-			"stars": "746",
+			"stars": "750",
 			"tagline": "daemons with DX"
 		},
 		{
@@ -86,7 +86,7 @@
 			"logo": "https://jdx.dev/images/projects/jactionlint.svg",
 			"name": "arbitre",
 			"repo": "jdx/arbitre",
-			"stars": "491",
+			"stars": "492",
 			"tagline": "GitHub Actions workflow linter"
 		},
 		{
@@ -108,8 +108,19 @@
 			"logo": "https://jdx.dev/images/projects/packslip.svg",
 			"name": "packslip",
 			"repo": "jdx/packslip",
-			"stars": "240",
+			"stars": "241",
 			"tagline": "signed release manifests"
+		},
+		{
+			"description": "A clean-room MIT reimplementation of Nix in Rust — no daemon, no root, no /nix.",
+			"href": "https://jdix.jdx.dev",
+			"install": "mise use -g jdix",
+			"kind": "Rust CLI",
+			"logo": "https://jdx.dev/images/projects/jdix.svg",
+			"name": "jdix",
+			"repo": "jdx/jdix",
+			"stars": "233",
+			"tagline": "Nix without Nix"
 		},
 		{
 			"description": "Editorialized release notes powered by AI.",
@@ -121,17 +132,6 @@
 			"repo": "jdx/communique",
 			"stars": "142",
 			"tagline": "AI-edited release notes"
-		},
-		{
-			"description": "A clean-room MIT reimplementation of Nix in Rust — no daemon, no root, no /nix.",
-			"href": "https://jdix.jdx.dev",
-			"install": "mise use -g jdix",
-			"kind": "Rust CLI",
-			"logo": "https://jdx.dev/images/projects/jdix.svg",
-			"name": "jdix",
-			"repo": "jdx/jdix",
-			"stars": "105",
-			"tagline": "Nix without Nix"
 		},
 		{
 			"description": "Benchmark CLIs and track performance over time.",
@@ -198,42 +198,42 @@
 		"value": 13672032,
 		"dau": 750516
 	},
-	"stars": 49010,
+	"stars": 49049,
 	"issues": {
-		"count": 34,
-		"query": "user:jdx org:aubepkg is:public archived:false is:open is:issue -author:app/github-actions"
+		"count": 2,
+		"query": "user:jdx org:aubepkg is:public archived:false is:open is:issue"
 	},
 	"prs": {
-		"count": 62,
+		"count": 27,
 		"query": "user:jdx org:aubepkg is:public archived:false is:open is:pr draft:false -author:app/jdx-aube-lock -author:mise-en-dev -author:app/renovate NOT \"chore: release\" in:title"
 	},
 	"github": {
 		"created_at": "2010-03-04T23:56:27Z",
-		"followers": 4593,
+		"followers": 4595,
 		"public_repos": 419,
-		"prs": 16825,
-		"prs_merged": 15800,
+		"prs": 16970,
+		"prs_merged": 15971,
 		"year": 2026,
-		"contributions_year": 26505,
-		"contributions_all": 69516,
-		"streak_current": 156,
-		"streak_longest": 156,
+		"contributions_year": 26677,
+		"contributions_all": 69688,
+		"streak_current": 157,
+		"streak_longest": 157,
 		"languages": {
-			"Rust": 105204855,
-			"Shell": 10826275,
+			"Rust": 107281403,
+			"Shell": 10986172,
 			"TypeScript": 3380730,
-			"Python": 3235183,
+			"Python": 3247693,
 			"JavaScript": 1378259,
 			"Vim Script": 1006159,
 			"Go": 777376,
-			"PowerShell": 627725,
-			"Pkl": 617163,
+			"PowerShell": 640435,
+			"Pkl": 627477,
 			"Lua": 309656,
 			"HTML": 288894,
 			"C": 282267,
 			"CSS": 253257,
 			"Astro": 203392,
-			"Ruby": 197843,
+			"Ruby": 203245,
 			"Luau": 174249,
 			"Vue": 143936,
 			"Objective-C++": 122871,
