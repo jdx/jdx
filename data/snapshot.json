@@ -198,7 +198,7 @@
 		"value": 13928314,
 		"dau": 379566
 	},
-	"stars": 49255,
+	"stars": 49257,
 	"issues": {
 		"count": 0,
 		"query": "user:jdx org:aubepkg is:public archived:false is:open is:issue"
@@ -211,7 +211,7 @@
 		"created_at": "2010-03-04T23:56:27Z",
 		"followers": 4599,
 		"public_repos": 418,
-		"prs": 17416,
+		"prs": 17417,
 		"prs_merged": 16444,
 		"year": 2026,
 		"contributions_year": 27142,
@@ -219,10 +219,10 @@
 		"streak_current": 159,
 		"streak_longest": 159,
 		"languages": {
-			"Rust": 113398730,
-			"Shell": 11535034,
+			"Rust": 113466115,
+			"Shell": 11536425,
 			"TypeScript": 3399608,
-			"Python": 3342674,
+			"Python": 3343751,
 			"JavaScript": 1396731,
 			"Vim Script": 1006159,
 			"Go": 779669,
