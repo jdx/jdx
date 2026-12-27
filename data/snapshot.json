@@ -9,7 +9,7 @@
 			"logo": "https://jdx.dev/images/projects/mise.svg",
 			"name": "mise",
 			"repo": "jdx/mise",
-			"stars": "37.3k",
+			"stars": "37.4k",
 			"tagline": "dev tools, env vars, and tasks"
 		},
 		{
@@ -42,7 +42,7 @@
 			"logo": "https://jdx.dev/images/projects/hk.png",
 			"name": "hk",
 			"repo": "jdx/hk",
-			"stars": "1.4k",
+			"stars": "1.5k",
 			"tagline": "fast git hooks and lints"
 		},
 		{
@@ -75,7 +75,7 @@
 			"logo": "https://jdx.dev/images/projects/pitchfork.png",
 			"name": "pitchfork",
 			"repo": "jdx/pitchfork",
-			"stars": "752",
+			"stars": "754",
 			"tagline": "daemons with DX"
 		},
 		{
@@ -86,7 +86,7 @@
 			"logo": "https://jdx.dev/images/projects/jactionlint.svg",
 			"name": "arbitre",
 			"repo": "jdx/arbitre",
-			"stars": "494",
+			"stars": "519",
 			"tagline": "GitHub Actions workflow linter"
 		},
 		{
@@ -108,7 +108,7 @@
 			"logo": "https://jdx.dev/images/projects/jdix.svg",
 			"name": "jdix",
 			"repo": "jdx/jdix",
-			"stars": "258",
+			"stars": "276",
 			"tagline": "Nix without Nix"
 		},
 		{
@@ -130,7 +130,7 @@
 			"logo": "https://jdx.dev/images/projects/communique.svg",
 			"name": "communique",
 			"repo": "jdx/communique",
-			"stars": "142",
+			"stars": "143",
 			"tagline": "AI-edited release notes"
 		},
 		{
@@ -198,36 +198,36 @@
 		"value": 13521567,
 		"dau": 263206
 	},
-	"stars": 49304,
+	"stars": 49313,
 	"issues": {
-		"count": 4,
+		"count": 2,
 		"query": "user:jdx org:aubepkg is:public archived:false is:open is:issue"
 	},
 	"prs": {
-		"count": 14,
+		"count": 4,
 		"query": "user:jdx org:aubepkg is:public archived:false is:open is:pr draft:false -author:mise-en-dev -author:app/renovate NOT \"chore: release\" in:title"
 	},
 	"github": {
 		"created_at": "2010-03-04T23:56:27Z",
 		"followers": 4601,
 		"public_repos": 418,
-		"prs": 17505,
-		"prs_merged": 16519,
+		"prs": 17532,
+		"prs_merged": 16554,
 		"year": 2026,
-		"contributions_year": 27219,
-		"contributions_all": 70230,
+		"contributions_year": 27254,
+		"contributions_all": 70265,
 		"streak_current": 160,
 		"streak_longest": 160,
 		"languages": {
-			"Rust": 114004013,
-			"Shell": 11568832,
+			"Rust": 114317475,
+			"Shell": 11607690,
 			"Python": 3483962,
 			"TypeScript": 3399608,
-			"JavaScript": 1396731,
+			"JavaScript": 1403355,
 			"Vim Script": 1006159,
 			"Go": 779669,
 			"PowerShell": 661371,
-			"Pkl": 630172,
+			"Pkl": 630299,
 			"Lua": 318489,
 			"C": 289190,
 			"HTML": 288894,
