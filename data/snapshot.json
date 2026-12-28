@@ -9,7 +9,7 @@
 			"logo": "https://jdx.dev/images/projects/mise.svg",
 			"name": "mise",
 			"repo": "jdx/mise",
-			"stars": "37.4k",
+			"stars": "37.5k",
 			"tagline": "dev tools, env vars, and tasks"
 		},
 		{
@@ -86,8 +86,19 @@
 			"logo": "https://jdx.dev/images/projects/jactionlint.svg",
 			"name": "arbitre",
 			"repo": "jdx/arbitre",
-			"stars": "519",
+			"stars": "536",
 			"tagline": "GitHub Actions workflow linter"
+		},
+		{
+			"description": "A clean-room MIT reimplementation of Nix in Rust — no daemon, no root, no /nix.",
+			"href": "https://jdix.jdx.dev",
+			"install": "mise use -g jdix",
+			"kind": "Rust CLI",
+			"logo": "https://jdx.dev/images/projects/jdix.svg",
+			"name": "jdix",
+			"repo": "jdx/jdix",
+			"stars": "278",
+			"tagline": "Nix without Nix"
 		},
 		{
 			"description": "Prompt components for building polished Rust CLIs.",
@@ -99,17 +110,6 @@
 			"repo": "jdx/demand",
 			"stars": "276",
 			"tagline": "prompts for Rust CLIs"
-		},
-		{
-			"description": "A clean-room MIT reimplementation of Nix in Rust — no daemon, no root, no /nix.",
-			"href": "https://jdix.jdx.dev",
-			"install": "mise use -g jdix",
-			"kind": "Rust CLI",
-			"logo": "https://jdx.dev/images/projects/jdix.svg",
-			"name": "jdix",
-			"repo": "jdx/jdix",
-			"stars": "276",
-			"tagline": "Nix without Nix"
 		},
 		{
 			"description": "A signed release manifest for vendor binaries.",
@@ -198,39 +198,39 @@
 		"value": 13216331,
 		"dau": 208528
 	},
-	"stars": 49369,
+	"stars": 49401,
 	"issues": {
 		"count": 4,
 		"query": "user:jdx org:aubepkg is:public archived:false is:open is:issue"
 	},
 	"prs": {
-		"count": 15,
+		"count": 16,
 		"query": "user:jdx org:aubepkg is:public archived:false is:open is:pr draft:false -author:mise-en-dev -author:app/renovate NOT \"chore: release\" in:title"
 	},
 	"github": {
 		"created_at": "2010-03-04T23:56:27Z",
-		"followers": 4603,
+		"followers": 4605,
 		"public_repos": 418,
-		"prs": 17640,
-		"prs_merged": 16650,
+		"prs": 17667,
+		"prs_merged": 16675,
 		"year": 2026,
-		"contributions_year": 27353,
-		"contributions_all": 70364,
-		"streak_current": 161,
-		"streak_longest": 161,
+		"contributions_year": 27377,
+		"contributions_all": 70388,
+		"streak_current": 162,
+		"streak_longest": 162,
 		"languages": {
-			"Rust": 115018188,
-			"Shell": 11686617,
-			"Python": 3496364,
+			"Rust": 115433924,
+			"Shell": 11776062,
+			"Python": 3498668,
 			"TypeScript": 3418786,
 			"JavaScript": 1431047,
 			"Vim Script": 1006159,
 			"Go": 779669,
-			"PowerShell": 661371,
-			"Pkl": 630299,
+			"PowerShell": 670530,
+			"Pkl": 630869,
 			"Lua": 326125,
 			"C": 289190,
-			"HTML": 288894,
+			"HTML": 288361,
 			"CSS": 253257,
 			"Astro": 203417,
 			"Ruby": 203398,
