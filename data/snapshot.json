@@ -9,7 +9,7 @@
 			"logo": "https://jdx.dev/images/projects/mise.svg",
 			"name": "mise",
 			"repo": "jdx/mise",
-			"stars": "37.5k",
+			"stars": "37.6k",
 			"tagline": "dev tools, env vars, and tasks"
 		},
 		{
@@ -75,7 +75,7 @@
 			"logo": "https://jdx.dev/images/projects/pitchfork.png",
 			"name": "pitchfork",
 			"repo": "jdx/pitchfork",
-			"stars": "754",
+			"stars": "757",
 			"tagline": "daemons with DX"
 		},
 		{
@@ -86,7 +86,7 @@
 			"logo": "https://jdx.dev/images/projects/jactionlint.svg",
 			"name": "arbitre",
 			"repo": "jdx/arbitre",
-			"stars": "536",
+			"stars": "557",
 			"tagline": "GitHub Actions workflow linter"
 		},
 		{
@@ -97,7 +97,7 @@
 			"logo": "https://jdx.dev/images/projects/jdix.svg",
 			"name": "jdix",
 			"repo": "jdx/jdix",
-			"stars": "278",
+			"stars": "283",
 			"tagline": "Nix without Nix"
 		},
 		{
@@ -119,7 +119,7 @@
 			"logo": "https://jdx.dev/images/projects/packslip.svg",
 			"name": "packslip",
 			"repo": "jdx/packslip",
-			"stars": "242",
+			"stars": "243",
 			"tagline": "signed release manifests"
 		},
 		{
@@ -198,40 +198,40 @@
 		"value": 13166278,
 		"dau": 260400
 	},
-	"stars": 49465,
+	"stars": 49503,
 	"issues": {
-		"count": 3,
+		"count": 1,
 		"query": "user:jdx org:aubepkg is:public archived:false is:open is:issue"
 	},
 	"prs": {
-		"count": 34,
+		"count": 11,
 		"query": "user:jdx org:aubepkg is:public archived:false is:open is:pr draft:false -author:mise-en-dev -author:app/renovate NOT \"chore: release\" in:title"
 	},
 	"github": {
 		"created_at": "2010-03-04T23:56:27Z",
-		"followers": 4611,
-		"public_repos": 418,
-		"prs": 17764,
-		"prs_merged": 16755,
+		"followers": 4612,
+		"public_repos": 422,
+		"prs": 17916,
+		"prs_merged": 16920,
 		"year": 2026,
-		"contributions_year": 27480,
-		"contributions_all": 70491,
-		"streak_current": 50,
-		"streak_longest": 111,
+		"contributions_year": 27644,
+		"contributions_all": 70655,
+		"streak_current": 163,
+		"streak_longest": 163,
 		"languages": {
-			"Rust": 116481620,
-			"Shell": 11980635,
-			"Python": 3499613,
+			"Rust": 119548170,
+			"Shell": 12268663,
+			"Python": 3526762,
 			"TypeScript": 3418786,
-			"JavaScript": 1431047,
+			"JavaScript": 1483681,
 			"Vim Script": 1006159,
 			"Go": 781730,
 			"PowerShell": 672701,
-			"Pkl": 632092,
-			"Lua": 326125,
+			"Pkl": 634684,
+			"Lua": 322404,
 			"C": 289190,
 			"HTML": 288361,
-			"CSS": 253257,
+			"CSS": 254597,
 			"Ruby": 204639,
 			"Astro": 203417,
 			"Luau": 174249,
