@@ -75,7 +75,7 @@
 			"logo": "https://jdx.dev/images/projects/pitchfork.png",
 			"name": "pitchfork",
 			"repo": "jdx/pitchfork",
-			"stars": "757",
+			"stars": "760",
 			"tagline": "daemons with DX"
 		},
 		{
@@ -86,7 +86,7 @@
 			"logo": "https://jdx.dev/images/projects/jactionlint.svg",
 			"name": "arbitre",
 			"repo": "jdx/arbitre",
-			"stars": "557",
+			"stars": "564",
 			"tagline": "GitHub Actions workflow linter"
 		},
 		{
@@ -97,7 +97,7 @@
 			"logo": "https://jdx.dev/images/projects/jdix.svg",
 			"name": "jdix",
 			"repo": "jdx/jdix",
-			"stars": "283",
+			"stars": "285",
 			"tagline": "Nix without Nix"
 		},
 		{
@@ -194,36 +194,36 @@
 		}
 	],
 	"mau": {
-		"date": "2026-12-28",
-		"value": 13470849,
-		"dau": 383988
+		"date": "2026-12-29",
+		"value": 13597986,
+		"dau": 368896
 	},
-	"stars": 49571,
+	"stars": 49610,
 	"issues": {
-		"count": 2,
+		"count": 5,
 		"query": "user:jdx org:aubepkg is:public archived:false is:open is:issue"
 	},
 	"prs": {
-		"count": 18,
+		"count": 8,
 		"query": "user:jdx org:aubepkg is:public archived:false is:open is:pr draft:false -author:mise-en-dev -author:app/renovate NOT \"chore: release\" in:title"
 	},
 	"github": {
 		"created_at": "2010-03-04T23:56:27Z",
 		"followers": 4616,
 		"public_repos": 422,
-		"prs": 18114,
-		"prs_merged": 17106,
+		"prs": 18172,
+		"prs_merged": 17172,
 		"year": 2026,
-		"contributions_year": 27863,
-		"contributions_all": 70874,
-		"streak_current": 163,
-		"streak_longest": 163,
+		"contributions_year": 27909,
+		"contributions_all": 70920,
+		"streak_current": 52,
+		"streak_longest": 111,
 		"languages": {
-			"Rust": 121953808,
-			"Shell": 12534878,
-			"Python": 3536060,
+			"Rust": 122824710,
+			"Shell": 12635735,
+			"Python": 3541212,
 			"TypeScript": 3434515,
-			"JavaScript": 1626642,
+			"JavaScript": 1743175,
 			"Vim Script": 1006159,
 			"Go": 781730,
 			"PowerShell": 678679,
@@ -231,7 +231,7 @@
 			"Lua": 322404,
 			"C": 289190,
 			"HTML": 288361,
-			"CSS": 261403,
+			"CSS": 262364,
 			"Ruby": 206717,
 			"Astro": 203417,
 			"Luau": 174249,
