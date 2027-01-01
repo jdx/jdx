@@ -9,7 +9,7 @@
 			"logo": "https://jdx.dev/images/projects/mise.svg",
 			"name": "mise",
 			"repo": "jdx/mise",
-			"stars": "37.6k",
+			"stars": "37.7k",
 			"tagline": "dev tools, env vars, and tasks"
 		},
 		{
@@ -86,7 +86,7 @@
 			"logo": "https://jdx.dev/images/projects/jactionlint.svg",
 			"name": "arbitre",
 			"repo": "jdx/arbitre",
-			"stars": "576",
+			"stars": "578",
 			"tagline": "GitHub Actions workflow linter"
 		},
 		{
@@ -97,7 +97,7 @@
 			"logo": "https://jdx.dev/images/projects/jdix.svg",
 			"name": "jdix",
 			"repo": "jdx/jdix",
-			"stars": "286",
+			"stars": "290",
 			"tagline": "Nix without Nix"
 		},
 		{
@@ -119,7 +119,7 @@
 			"logo": "https://jdx.dev/images/projects/packslip.svg",
 			"name": "packslip",
 			"repo": "jdx/packslip",
-			"stars": "245",
+			"stars": "246",
 			"tagline": "signed release manifests"
 		},
 		{
@@ -130,7 +130,7 @@
 			"logo": "https://jdx.dev/images/projects/communique.svg",
 			"name": "communique",
 			"repo": "jdx/communique",
-			"stars": "143",
+			"stars": "145",
 			"tagline": "AI-edited release notes"
 		},
 		{
@@ -141,7 +141,7 @@
 			"logo": "https://jdx.dev/images/projects/tak.svg",
 			"name": "tak",
 			"repo": "jdx/tak",
-			"stars": "53",
+			"stars": "54",
 			"tagline": "CLI performance, tracked"
 		},
 		{
@@ -152,7 +152,7 @@
 			"logo": "https://jdx.dev/images/projects/ruby.svg",
 			"name": "ruby",
 			"repo": "jdx/ruby",
-			"stars": "47",
+			"stars": "48",
 			"tagline": "precompiled Rubies"
 		}
 	],
@@ -194,39 +194,39 @@
 		}
 	],
 	"mau": {
-		"date": "2026-12-30",
-		"value": 13359767,
-		"dau": 362552
+		"date": "2026-12-31",
+		"value": 12929706,
+		"dau": 276572
 	},
-	"stars": 49722,
+	"stars": 49755,
 	"issues": {
-		"count": 1,
+		"count": 3,
 		"query": "user:jdx org:aubepkg is:public archived:false is:open is:issue"
 	},
 	"prs": {
-		"count": 15,
-		"query": "user:jdx org:aubepkg is:public archived:false is:open is:pr draft:false -author:app/renovate NOT \"chore: release\" in:title"
+		"count": 5,
+		"query": "user:jdx org:aubepkg is:public archived:false is:open is:pr draft:false -author:app/jdx-aube-lock -author:mise-en-dev -author:app/renovate NOT \"chore: release\" in:title"
 	},
 	"github": {
 		"created_at": "2010-03-04T23:56:27Z",
-		"followers": 4618,
+		"followers": 4617,
 		"public_repos": 426,
-		"prs": 18735,
-		"prs_merged": 17722,
+		"prs": 18791,
+		"prs_merged": 17788,
 		"year": 2027,
-		"contributions_year": 2,
-		"contributions_all": 71640,
+		"contributions_year": 18,
+		"contributions_all": 71723,
 		"streak_current": 166,
 		"streak_longest": 166,
 		"languages": {
-			"Rust": 126596061,
-			"Shell": 13141105,
-			"TypeScript": 3681559,
-			"Python": 3563564,
-			"JavaScript": 2300273,
+			"Rust": 127829406,
+			"Shell": 13318158,
+			"TypeScript": 3682389,
+			"Python": 3598562,
+			"JavaScript": 2395449,
 			"Vim Script": 1006159,
 			"Go": 768364,
-			"PowerShell": 687937,
+			"PowerShell": 720693,
 			"Pkl": 637432,
 			"Lua": 322404,
 			"C": 289190,
@@ -238,8 +238,8 @@
 			"Vue": 143936,
 			"Objective-C++": 123161,
 			"Roff": 70707,
-			"Nix": 58697,
-			"Dockerfile": 41150,
+			"Nix": 58669,
+			"Dockerfile": 41153,
 			"Assembly": 39003,
 			"C++": 28605,
 			"Linker Script": 24748,
