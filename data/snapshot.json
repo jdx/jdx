@@ -198,7 +198,7 @@
 		"value": 12929706,
 		"dau": 276572
 	},
-	"stars": 49755,
+	"stars": 49764,
 	"issues": {
 		"count": 3,
 		"query": "user:jdx org:aubepkg is:public archived:false is:open is:issue"
@@ -215,7 +215,7 @@
 		"prs_merged": 17788,
 		"year": 2027,
 		"contributions_year": 18,
-		"contributions_all": 71723,
+		"contributions_all": 71701,
 		"streak_current": 166,
 		"streak_longest": 166,
 		"languages": {
