@@ -1,3 +1,5 @@
+min_version = "2026.12.23"
+
 [tools]
 node = "26"
 aube = "v2.13.0"
@@ -22,3 +24,17 @@ run = "node src/render.ts"
 description = "fetch fresh data and regenerate the profile README"
 depends = ["fetch"]
 run = "node src/render.ts"
+
+[upgrade_prs]
+extends = "git::https://github.com/jdx/workflows.git//upgrade-prs.toml"
+schedule = "friday"
+# Without required checks, automatic merging could skip CI.
+automerge = false
+
+[upgrade_prs.groups.node]
+tools = ["node"]
+
+[upgrade_prs.groups.node-major]
+tools = ["node"]
+bump = true
+automerge = false
