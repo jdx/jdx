@@ -198,32 +198,32 @@
 		"value": 12929706,
 		"dau": 276572
 	},
-	"stars": 49827,
+	"stars": 49830,
 	"issues": {
-		"count": 1,
+		"count": 2,
 		"query": "user:jdx org:aubepkg is:public archived:false is:open is:issue"
 	},
 	"prs": {
-		"count": 7,
-		"query": "user:jdx org:aubepkg is:public archived:false is:open is:pr draft:false -author:app/jdx-octroi NOT \"chore: release\" in:title"
+		"count": 34,
+		"query": "user:jdx org:aubepkg is:public archived:false is:open is:pr draft:false -author:mise-en-dev NOT \"chore: release\" in:title"
 	},
 	"github": {
 		"created_at": "2010-03-04T23:56:27Z",
 		"followers": 4619,
 		"public_repos": 426,
-		"prs": 19293,
-		"prs_merged": 18282,
+		"prs": 19333,
+		"prs_merged": 18294,
 		"year": 2027,
-		"contributions_year": 1265,
-		"contributions_all": 72787,
+		"contributions_year": 1318,
+		"contributions_all": 72858,
 		"streak_current": 167,
 		"streak_longest": 167,
 		"languages": {
-			"Rust": 129235494,
-			"Shell": 13538423,
-			"TypeScript": 3800071,
+			"Rust": 129308984,
+			"Shell": 13545268,
+			"TypeScript": 3823336,
 			"Python": 3715876,
-			"JavaScript": 2988785,
+			"JavaScript": 3013306,
 			"Vim Script": 1006159,
 			"Go": 768364,
 			"PowerShell": 746568,
@@ -233,7 +233,7 @@
 			"C": 289190,
 			"HTML": 288361,
 			"Astro": 205850,
-			"Ruby": 190575,
+			"Ruby": 190740,
 			"Luau": 174249,
 			"Vue": 143960,
 			"Objective-C++": 123161,
